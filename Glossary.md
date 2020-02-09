@@ -20,4 +20,3 @@
 - Lyft
 - Uber
 - Taxi Service
-- Public Transport
