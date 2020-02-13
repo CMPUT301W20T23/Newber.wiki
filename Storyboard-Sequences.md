@@ -2,3 +2,6 @@ Click [here](https://www.figma.com/file/18Me0nYVJwmhjQ1JmTQGqZ/Newber) to view t
 
 ## **Rider**
 ![](images/Part2StoryboardRider.png)
+
+## **Driver**
+![](images/Part2StoryboardDriver.png)
