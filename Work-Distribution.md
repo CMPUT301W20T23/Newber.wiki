@@ -10,3 +10,6 @@
 
 ## **Jessica**
 - Designed UML class diagram
+
+## **Gaurav**
+- Designed UML class diagram
