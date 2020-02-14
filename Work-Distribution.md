@@ -1,9 +1,9 @@
 # Part 2
 
-## *Ayushi*
+## **Ayushi**
 - Storyboard Sequences
 - User Interface MockUps
 
-## *Amy*
+## **Amy**
 - Storyboard Sequences
 - User Interface MockUps
