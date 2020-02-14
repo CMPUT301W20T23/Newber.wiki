@@ -19,7 +19,7 @@
 ### Competitive Products
 - Lyft
 - Uber
-- Taxi Service
+- Taxi Services
 
 ### License Information
 Copyright 2020 Team23
