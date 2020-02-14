@@ -7,3 +7,6 @@
 ## **Amy**
 - Storyboard Sequences
 - User Interface MockUps
+
+## **Jessica**
+- Designed UML class diagram
