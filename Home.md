@@ -10,6 +10,8 @@ Welcome to the Newber wiki!
 
 * [Glossary and Information Sources](https://github.com/CMPUT301W20T23/Newber/wiki/Glossary-and-Information-Sources)
 
+* [Work Distribution](https://github.com/CMPUT301W20T23/Newber/wiki/Work-Distribution)
+
 ## **Project Part 3**
 
 ## **Project Part 4**
