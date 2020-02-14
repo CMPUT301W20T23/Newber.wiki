@@ -13,3 +13,7 @@
 
 ## **Gaurav**
 - Designed UML class diagram
+
+## **Arthur**
+- Built project backlog, assigning rationale, length, and risk
+- Defined glossary, and added a license
