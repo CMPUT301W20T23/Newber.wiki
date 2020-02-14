@@ -1,1 +1,1 @@
-![](images/Part2UML.bmp)
+![](images/Part2UML.png)
