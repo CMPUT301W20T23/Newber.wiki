@@ -1,12 +1,12 @@
 # Part 2
 
 ## **Ayushi**
-- Storyboard Sequences
-- User Interface MockUps
+- Designed storyboard sequences
+- Designed UI mockups
 
 ## **Amy**
-- Storyboard Sequences
-- User Interface MockUps
+- Designed storyboard sequences
+- Designed UI mockups
 
 ## **Jessica**
 - Designed UML class diagram

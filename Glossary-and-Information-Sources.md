@@ -13,7 +13,7 @@
 ### Ride
 > A request made by a rider that has been accepted by a driver
 
-### Payment
+### QR Bucks Payment
 > A method for the rider to pay the driver in, in QR code in this project
 
 ### Competitive Products
