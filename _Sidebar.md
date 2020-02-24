@@ -1,5 +1,12 @@
 **Part 2**
+* [Product Backlog](https://github.com/CMPUT301W20T23/Newber/projects/1)
+* [UML Class Diagram](https://github.com/CMPUT301W20T23/Newber/wiki/Part-2-UML-Class-Diagram)
+* [User Interface Mockups](https://github.com/CMPUT301W20T23/Newber/wiki/Part-2-User-Interface-Mockups)
+* [Storyboard Sequences](https://github.com/CMPUT301W20T23/Newber/wiki/Part-2-Storyboard-Sequences)
+* [Glossary and Information Sources](https://github.com/CMPUT301W20T23/Newber/wiki/Part-2-Glossary-and-Information-Sources)
+* [Work Distribution](https://github.com/CMPUT301W20T23/Newber/wiki/Part-2-Work-Distribution)
 
 **Part 3**
+* [Work Distribution](https://github.com/CMPUT301W20T23/Newber/wiki/Part-3-Work-Distribution)
 
 **Part 4**
