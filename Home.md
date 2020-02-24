@@ -9,5 +9,6 @@ Welcome to the Newber wiki!
 * [Work Distribution](https://github.com/CMPUT301W20T23/Newber/wiki/Part-2-Work-Distribution)
 
 ## **Project Part 3**
+* [Work Distribution](https://github.com/CMPUT301W20T23/Newber/wiki/Part-3-Work-Distribution)
 
 ## **Project Part 4**
