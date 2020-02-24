@@ -3,3 +3,9 @@
     - set up project with model classes and Firebase database
     - implement user login/sign-up with Firebase authentication
     - implement user profile with editable contact information
+
+## **Gaurav**
+- Pair-programmed with Jessica to: 
+    - set up project with model classes and Firebase database
+    - implement user login/sign-up with Firebase authentication
+    - implement user profile with editable contact information
