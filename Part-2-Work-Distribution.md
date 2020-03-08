@@ -1,5 +1,3 @@
-# Part 2
-
 ## **Ayushi**
 - Designed storyboard sequences
 - Designed UI mockups
