@@ -3,15 +3,15 @@
 
 ## February 21 - February 27:
 - Implement logout (Jessica)
-- Look into Google Maps API
-- Look into QR codes
+- Look into Google Maps API (Ibrahim)
+- Look into QR codes (Arthur)
 
 ## February 28 - March 5:
-- Design rider main screen
-- Complete Google Maps Autocomplete feature
+- Design rider main screen (Amy)
+- Complete Google Maps Autocomplete feature (Ibrahim, Ayushi)
 
 ## March 6 - March 12:
-- Implement ride requests for both rider and driver
-- Design most of the UI
+- Implement ride requests for both rider and driver (Ibrahim, Ayushi, Amy, Arthur)
+- Design most of the UI (Everyone)
 - Complete Javadocs and unit testing for existing code (Jessica)
 - Write intent/UI tests (Gaurav)
