@@ -3,12 +3,12 @@
 
 ## February 21 - February 27:
 - Implement logout
-- Figure out Google Maps API
+- Look into Google Maps API
 - Look into QR codes
 
 ## February 28 - March 5:
 - Design rider main screen
-- Figure out Google Maps Autocomplete features
+- Complete Google Maps Autocomplete feature
 
 ## March 6 - March 12:
 - Implement rider requests for both rider and driver
