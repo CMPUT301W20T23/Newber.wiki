@@ -17,5 +17,5 @@
     - design ride request layout for rider
 
 ## **Amy**
-- set up main activity to change the main screen depending on the current request status
-- created fragments to be used by both driver and rider to show ride details
+- Set up main activity to change the main screen depending on the current request status
+- Created fragments to be used by both driver and rider to show ride details
