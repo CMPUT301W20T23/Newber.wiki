@@ -9,6 +9,7 @@ Welcome to the Newber wiki!
 * [Work Distribution](https://github.com/CMPUT301W20T23/Newber/wiki/Part-2-Work-Distribution)
 
 ## **Project Part 3**
+* [Glossary and Information Sources](https://github.com/CMPUT301W20T23/Newber/wiki/Part-3-Glossary-and-Information-Sources)
 * [Work Distribution](https://github.com/CMPUT301W20T23/Newber/wiki/Part-3-Work-Distribution)
 * [Sprint Planning](https://github.com/CMPUT301W20T23/Newber/wiki/Part-3-Sprint-Planning)
 
