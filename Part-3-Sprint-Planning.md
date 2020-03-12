@@ -42,6 +42,7 @@ Members present at weekly meeting:
 Goals:
 - Implement ride requests for both rider and driver (Ibrahim, Ayushi, Amy, Arthur)
 - Design most of the UI (Everyone)
+- Implement calling/emailing driver from accepted request screen (Jessica)
 - Complete Javadocs and unit testing for existing code (Jessica)
 - Write intent/UI tests (Gaurav)
 
