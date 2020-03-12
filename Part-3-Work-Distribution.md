@@ -4,6 +4,7 @@
     - implement user login/sign-up with Firebase authentication
     - implement user profile with editable contact information
 - Implemented logging out
+- Implemented calling/emailing driver from accepted request screen (currently using dummy values)
 - Commented code-base and created Javadocs
 - Wrote unit tests for the model classes
 - Updated glossary
