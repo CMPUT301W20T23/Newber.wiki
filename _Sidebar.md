@@ -7,6 +7,7 @@
 * [Work Distribution](https://github.com/CMPUT301W20T23/Newber/wiki/Part-2-Work-Distribution)
 
 **Part 3**
+* [UML Class Diagram](https://github.com/CMPUT301W20T23/Newber/wiki/Part-3-UML-Class-Diagram)
 * [Glossary and Information Sources](https://github.com/CMPUT301W20T23/Newber/wiki/Part-3-Glossary-and-Information-Sources)
 * [Sprint Planning](https://github.com/CMPUT301W20T23/Newber/wiki/Part-3-Sprint-Planning)
 * [Work Distribution](https://github.com/CMPUT301W20T23/Newber/wiki/Part-3-Work-Distribution)
