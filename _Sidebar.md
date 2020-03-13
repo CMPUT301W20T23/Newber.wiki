@@ -16,4 +16,4 @@
 **Part 4**
 
 **References**
-https://github.com/CMPUT301W20T23/Newber/wiki/References
+* [Link] (https://github.com/CMPUT301W20T23/Newber/wiki/References)
