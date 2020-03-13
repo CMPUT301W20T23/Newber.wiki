@@ -15,3 +15,7 @@
 ## **Arthur**
 - Built project backlog, assigning rationale, length, and risk
 - Defined glossary, and added a license
+
+## **Ibrahim**
+- Built project backlog, assigning rationale, length, and risk
+- Defined glossary, and added a license
