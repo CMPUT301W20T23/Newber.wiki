@@ -39,3 +39,8 @@
     - finish google maps search autocomplete feature
     - implement ride request functionality for rider
 - Updated Java docs
+
+## **Arthur**
+- Designed and implemented unit tests for several classes
+- Designed and implemented Intent tests for several activities
+- Found and solved some minor bugs and issues using the above tests
