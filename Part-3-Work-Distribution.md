@@ -38,6 +38,7 @@
 - Pair-programmed with Ayushi to:
     - finish google maps search autocomplete feature
     - implement making ride requests functionality for rider
+- Implementing geolocation
 - Updated Java docs
 
 ## **Arthur**
