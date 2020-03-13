@@ -19,7 +19,9 @@
 ## **Ayushi**
 - Pair-programmed with Ibrahim to:
     - finish google maps search autocomplete feature
-    - design ride request layout for rider
+    - implement ride request functionality for rider
+- Implemented searching and accepting ride request functionality for driver
+- Updated storyboard sequences and mockups
 
 ## **Amy**
 - Set up main activity to change the main screen depending on the current request status
