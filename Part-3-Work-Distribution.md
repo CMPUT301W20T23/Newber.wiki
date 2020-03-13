@@ -31,3 +31,11 @@
 - Implemented Driver-to-Rider and Rider-to-Driver interactions from Request Pending up to Request Completed
 - Main screen UI design
 - Updated storyboard sequences and mockups with Ayushi
+
+## **Ibrahim**
+- Implemented Google Maps Fragment to display it on the screen
+- Implemented User Permissions for MyLocation
+- Pair-programmed with Ayushi to:
+    - finish google maps search autocomplete feature
+    - implement ride request functionality for rider
+- Updated Java docs
