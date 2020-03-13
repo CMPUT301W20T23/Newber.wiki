@@ -26,3 +26,6 @@
 ## **Amy**
 - Set up main activity to change the main screen depending on the current request status
 - Created fragments to be used by both driver and rider to show ride details
+- Implemented Driver-to-Rider and Rider-to-Driver interactions from Request Pending up to Request Completed
+- Main screen UI design
+- Updated storyboard sequences and mockups with Ayushi
