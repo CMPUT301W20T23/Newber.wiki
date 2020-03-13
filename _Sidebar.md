@@ -14,3 +14,6 @@
 * [Work Distribution](https://github.com/CMPUT301W20T23/Newber/wiki/Part-3-Work-Distribution)
 
 **Part 4**
+
+**References**
+https://github.com/CMPUT301W20T23/Newber/wiki/References
