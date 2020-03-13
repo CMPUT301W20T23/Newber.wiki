@@ -7,3 +7,4 @@ Our UML class diagram has been split into three diagrams, each focusing on one o
 ![](images/Part3ControlUML.png)
 
 ## Boundary UML Class Diagram
+![](images/Part3BoundaryUML.png)
