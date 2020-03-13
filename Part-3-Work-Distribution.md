@@ -21,8 +21,8 @@
 ## **Ayushi**
 - Pair-programmed with Ibrahim to:
     - finish google maps search autocomplete feature
-    - implement ride request functionality for rider
-- Implemented searching and accepting ride request functionality for driver
+    - implement making ride requests functionality for rider
+- Implemented searching and accepting ride requests functionality for driver
 - Updated storyboard sequences and mockups with Amy
 
 ## **Amy**
@@ -37,7 +37,7 @@
 - Implemented User Permissions for MyLocation
 - Pair-programmed with Ayushi to:
     - finish google maps search autocomplete feature
-    - implement ride request functionality for rider
+    - implement making ride requests functionality for rider
 - Updated Java docs
 
 ## **Arthur**
