@@ -15,13 +15,15 @@
     - set up project with model classes and Firebase database
     - implement user login/sign-up with Firebase authentication
     - implement user profile with editable contact information
+- Wrote UI tests for LoginActivity, SignUpActivity
+- Updated UML with Jessica
 
 ## **Ayushi**
 - Pair-programmed with Ibrahim to:
     - finish google maps search autocomplete feature
     - implement ride request functionality for rider
 - Implemented searching and accepting ride request functionality for driver
-- Updated storyboard sequences and mockups
+- Updated storyboard sequences and mockups with Amy
 
 ## **Amy**
 - Set up main activity to change the main screen depending on the current request status
