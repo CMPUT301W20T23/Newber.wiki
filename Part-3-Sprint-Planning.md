@@ -47,3 +47,6 @@ Goals:
 - Write intent/UI tests (Gaurav)
 
 Review:
+- Ride requests were implemented with connectivity to Firebase
+- Calling/emailing driver from accepted request screen was implemented
+- Javadocs, unit tests, and intent tests were done
