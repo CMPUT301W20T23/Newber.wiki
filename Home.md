@@ -18,6 +18,7 @@ Welcome to the Newber wiki!
 * [Sprint Planning](https://github.com/CMPUT301W20T23/Newber/wiki/Part-3-Sprint-Planning)
 
 ## **Project Part 4**
+* [Spring Planning](https://github.com/CMPUT301W20T23/Newber/wiki/Part-4-Sprint-Planning)
 
 ## **References**
 * [Link](https://github.com/CMPUT301W20T23/Newber/wiki/References)
