@@ -27,6 +27,7 @@ Review:
 Members present at weekly meeting:
 
 Goals:
+- Refactoring (All)
 - Finalize UI (All)
 - Brainstorm and implement bonus features (All)
 - Tests and Javadocs (All)
