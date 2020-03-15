@@ -3,10 +3,10 @@ Members present at weekly meeting:
 - All
 
 Goals:
-- Implement drawing a route between start and end locations on the map
-- Implement offline functionality
-- Implement adjustable fare based on distance between start and end locations
-- Start QR Code payment front-end
+- Implement drawing a route between start and end locations on the map (Ayushi)
+- Implement offline functionality (Gaurav)
+- Implement adjustable fare based on distance between start and end locations (Jessica)
+- Start QR Code payment front-end (Arthur)
 
 Review:
 
@@ -14,12 +14,12 @@ Review:
 Members present at weekly meeting:
 
 Goals:
-- Implement push notifications for request offering/accepting
-- Implement payment back-end
-- Implement rating following ride completion
-- Implement rider being able to view driver profile
-- Implement role switching
-- Implement displaying profile info in dialog when any username is clicked
+- Implement push notifications for request offering/accepting (Ayushi)
+- Implement payment back-end (Ibrahim, Arthur)
+- Implement rating following ride completion (Amy)
+- Implement rider being able to view driver profile (Jessica)
+- Implement role switching (Amy, Jessica)
+- Implement displaying profile info in dialog when any username is clicked (Gaurav)
 
 Review:
 
@@ -27,8 +27,8 @@ Review:
 Members present at weekly meeting:
 
 Goals:
-- Finalize UI
-- Brainstorm and implement bonus features
-- Tests and Javadocs
+- Finalize UI (All)
+- Brainstorm and implement bonus features (All)
+- Tests and Javadocs (All)
 
 Review:
