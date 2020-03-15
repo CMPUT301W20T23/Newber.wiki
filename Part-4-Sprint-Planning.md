@@ -10,7 +10,7 @@ Goals:
 
 Review:
 
-## March 13 - March 19:
+## March 20 - March 26:
 Members present at weekly meeting:
 
 Goals:
@@ -23,7 +23,7 @@ Goals:
 
 Review:
 
-## March 13 - March 19:
+## March 27 - April 2:
 Members present at weekly meeting:
 
 Goals:
