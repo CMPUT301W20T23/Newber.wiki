@@ -22,8 +22,8 @@ Goals:
 - Implement payment back-end (Ibrahim, Arthur)
 - Implement rating following ride completion (Amy)
 - Implement rider being able to view driver profile (Jessica)
-- Implement role switching (Amy, Jessica)
 - Implement displaying profile info in dialog when any username is clicked (Gaurav)
+- Clean up UI (Gaurav)
 
 Review:
 
@@ -34,6 +34,8 @@ Goals:
 - Refactoring (All)
 - Finalize UI (All)
 - Brainstorm and implement bonus features (All)
+  - User role toggle
+  - Email activation
 - Tests and Javadocs (All)
 
 Review:
