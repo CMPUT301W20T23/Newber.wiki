@@ -9,6 +9,10 @@ Goals:
 - Start QR Code payment front-end (Arthur)
 
 Review:
+- Offline functionality is present
+- Adjustable fare was implemented
+- Route drawing was implemented
+- QR code front-end was started
 
 ## March 20 - March 26:
 Members present at weekly meeting:
