@@ -7,12 +7,14 @@ Goals:
 - Implement offline functionality (Gaurav)
 - Implement adjustable fare based on distance between start and end locations (Jessica)
 - Start QR Code payment front-end (Arthur)
+- Implement confirmation dialogs (Jessica)
 
 Review:
 - Offline functionality is present
 - Adjustable fare was implemented
 - Route drawing was implemented
 - QR code front-end was started
+- Confirmation dialogs implemented
 
 ## March 20 - March 26:
 Members present at weekly meeting:
