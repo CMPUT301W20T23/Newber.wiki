@@ -4,6 +4,6 @@ https://github.com/android/permissions-samples/blob/master/RuntimePermissionsBas
 - Adding Callbacks to get data from async functions: 
 https://stackoverflow.com/questions/57330766/how-to-get-data-from-any-asynchronous-operation-in-android/57330767
 
-- Drawing routes on google maps fragments
+- Drawing routes on google maps fragments:
 https://www.androidtutorialpoint.com/intermediate/google-maps-draw-path-two-points-using-google-directions-google-map-android-api-v2/
 https://medium.com/@trientran/android-working-with-google-maps-and-directions-api-44765433f19
