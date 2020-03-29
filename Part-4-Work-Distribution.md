@@ -9,3 +9,8 @@
 
 ## **Amy**
 - Implemented rating of driver by the rider upon payment completion
+
+## **Gaurav**
+- Implemented user input of fare using soft keyboard
+- Implemented user contact information display when username is clicked
+- Fixed pending, offered, accepted, in progress, and completed fragment user interfaces
