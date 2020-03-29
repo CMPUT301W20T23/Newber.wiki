@@ -28,11 +28,19 @@ Goals:
 - Clean up UI (Gaurav)
 
 Review:
+- Displaying profile info when username is clicked was implemented
+- Fragment UI was improved
+- Push notifications was started
+- QR code generation and scanning implemented, backend still needs to be done
+- Rating implemented
 
 ## March 27 - April 2:
 Members present at weekly meeting:
 
 Goals:
+- Finish push notifications (Ayushi)
+- Finish payments (Ibrahim, Arthur)
+- Integrate everything together (All)
 - Refactoring (All)
 - Finalize UI (All)
 - Brainstorm and implement bonus features (All)
