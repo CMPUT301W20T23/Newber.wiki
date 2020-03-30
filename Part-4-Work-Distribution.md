@@ -1,6 +1,7 @@
 ## **Jessica**
 - Implemented adjustable fare based on distance between start and end locations when making a ride request
 - Implemented confirmation dialogs for when a rider is cancelling an accepted request and completing an in-progress request
+- Implemented user contact information display when username is clicked
 
 ## **Ayushi**
 - Implemented getting route information between two locations using Directions API
