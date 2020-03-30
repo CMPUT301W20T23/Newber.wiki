@@ -41,11 +41,9 @@ Goals:
 - Finish push notifications (Ayushi)
 - Finish payments (Ibrahim, Arthur)
 - Integrate everything together (All)
-- Refactoring (All)
 - Finalize UI (All)
-- Brainstorm and implement bonus features (All)
-  - User role toggle
-  - Email activation
 - Tests and Javadocs (All)
+- Update storyboard and mockups (Ayushi, Amy)
+- Update UML (Jessica, Gaurav)
 
 Review:
