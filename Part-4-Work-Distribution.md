@@ -16,3 +16,8 @@
 - Implemented user input of fare using soft keyboard
 - Implemented user contact information display when username is clicked
 - Fixed pending, offered, accepted, in progress, and completed fragment user interfaces
+
+## **Arthur**
+- Implemented new payment fragment
+- Implemented QR Code generation for payment purposes
+- Implemented QR Code scanning for payment purposes
