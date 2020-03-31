@@ -7,6 +7,7 @@
 - Implemented getting route information between two locations using Directions API
 - Implemented drawing a polyline between endpoints on Google Maps fragments
 - Changed fare calculation to use route distance
+- Implemented push notifications for receiving ride acceptance updates
 
 ## **Amy**
 - Implemented rating of driver by the rider upon payment completion
