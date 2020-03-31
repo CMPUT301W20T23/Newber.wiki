@@ -10,3 +10,4 @@ https://medium.com/@trientran/android-working-with-google-maps-and-directions-ap
 
 - Firebase Push Notifications
 https://www.youtube.com/watch?v=Abh3r9hh5gw&t=285s
+https://stackoverflow.com/questions/45462666/notificationcompat-builder-deprecated-in-android-o
