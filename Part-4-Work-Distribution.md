@@ -11,6 +11,7 @@
 
 ## **Amy**
 - Implemented rating of driver by the rider upon payment completion
+- Code cleanup and minor bug fixes
 
 ## **Gaurav**
 - Implemented user input of fare using soft keyboard
