@@ -7,3 +7,6 @@ https://stackoverflow.com/questions/57330766/how-to-get-data-from-any-asynchrono
 - Drawing routes on google maps fragments:
 https://www.androidtutorialpoint.com/intermediate/google-maps-draw-path-two-points-using-google-directions-google-map-android-api-v2/
 https://medium.com/@trientran/android-working-with-google-maps-and-directions-api-44765433f19
+
+- Firebase Push Notifications
+https://www.youtube.com/watch?v=Abh3r9hh5gw&t=285s
