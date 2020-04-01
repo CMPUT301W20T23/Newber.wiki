@@ -23,3 +23,5 @@
 - Implemented new payment fragment
 - Implemented QR Code generation for payment purposes
 - Implemented QR Code scanning for payment purposes
+- Fixed existing intent testing following code revisions and additions
+- Added new intent tests for activities created for this part of the assignment
