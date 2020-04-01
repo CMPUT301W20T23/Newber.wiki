@@ -8,6 +8,7 @@
 - Implemented drawing a polyline between endpoints on Google Maps fragments
 - Changed fare calculation to use route distance
 - Implemented push notifications for receiving ride acceptance updates
+- Code cleanup and minor UI changes
 
 ## **Amy**
 - Implemented rating of driver by the rider upon payment completion
