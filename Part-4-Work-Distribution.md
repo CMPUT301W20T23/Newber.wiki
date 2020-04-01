@@ -13,6 +13,8 @@
 ## **Amy**
 - Implemented rating of driver by the rider upon payment completion
 - Code cleanup and minor bug fixes
+- Fixed existing unit testing following updates to the model classes
+- Added new unit tests for new Route class created
 
 ## **Gaurav**
 - Implemented user input of fare using soft keyboard
