@@ -2,6 +2,7 @@
 - Implemented adjustable fare based on distance between start and end locations when making a ride request
 - Implemented confirmation dialogs for when a rider is cancelling an accepted request and completing an in-progress request
 - Implemented user contact information display when username is clicked
+- Updated entity and controller UML diagrams
 
 ## **Ayushi**
 - Implemented getting route information between two locations using Directions API
@@ -19,7 +20,9 @@
 ## **Gaurav**
 - Implemented user input of fare using soft keyboard
 - Implemented user contact information display when username is clicked
-- Fixed pending, offered, accepted, in progress, and completed fragment user interfaces
+- Improved fragment user interfaces
+- Minor bug fixes involving fare storage and display
+- Updated boundary UML diagram
 
 ## **Arthur**
 - Implemented new payment fragment
