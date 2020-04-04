@@ -16,7 +16,7 @@ Welcome to the Newber wiki!
 * [Glossary and Information Sources](https://github.com/CMPUT301W20T23/Newber/wiki/Glossary-and-Information-Sources)
 * [Sprint Planning](https://github.com/CMPUT301W20T23/Newber/wiki/Part-3-Sprint-Planning)
 * [Work Distribution](https://github.com/CMPUT301W20T23/Newber/wiki/Part-3-Work-Distribution)
-* [Javadoc Documentation](https://github.com/CMPUT301W20T23/Newber/tree/master/Newber/app/src/main/javadocs)
+* [Javadocs Documentation](https://github.com/CMPUT301W20T23/Newber/tree/master/Newber/app/src/main/javadocs)
 
 ## **Project Part 4**
 * [Product Backlog](https://github.com/CMPUT301W20T23/Newber/projects/1)
@@ -26,7 +26,7 @@ Welcome to the Newber wiki!
 * [Glossary and Information Sources](https://github.com/CMPUT301W20T23/Newber/wiki/Glossary-and-Information-Sources)
 * [Sprint Planning](https://github.com/CMPUT301W20T23/Newber/wiki/Part-4-Sprint-Planning)
 * [Work Distribution](https://github.com/CMPUT301W20T23/Newber/wiki/Part-4-Work-Distribution)
-* [Javadoc Documentation](https://github.com/CMPUT301W20T23/Newber/tree/master/Newber/app/src/main/javadocs)
+* [Javadocs Documentation](https://github.com/CMPUT301W20T23/Newber/tree/master/Newber/app/src/main/javadocs)
 
 ## **References**
 * [Link](https://github.com/CMPUT301W20T23/Newber/wiki/References)
