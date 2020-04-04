@@ -18,6 +18,7 @@ Review:
 
 ## March 20 - March 26:
 Members present at weekly meeting:
+- All
 
 Goals:
 - Implement push notifications for request offering/accepting (Ayushi)
@@ -36,6 +37,7 @@ Review:
 
 ## March 27 - April 2:
 Members present at weekly meeting:
+- All
 
 Goals:
 - Finish push notifications (Ayushi)
@@ -47,3 +49,4 @@ Goals:
 - Update UML (Jessica, Gaurav)
 
 Review:
+- All done
