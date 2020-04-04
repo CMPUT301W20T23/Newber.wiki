@@ -30,3 +30,11 @@
 - Implemented QR Code scanning for payment purposes
 - Fixed existing intent testing following code revisions and additions
 - Added new intent tests for activities created for this part of the assignment
+
+## **Ibrahim**
+- Migrated app from Firebase Database to Firestore
+- Re-factored and Updated the structure of the app to have an MVC structure
+- Implemented QR Code generation and scanning for payment purposes
+- Connected QR Payment with Ratings on the Rider-side
+- Handled back-end balance transfers on QR scan
+- Updated Javadocs
