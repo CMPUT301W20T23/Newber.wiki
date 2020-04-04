@@ -8,7 +8,7 @@
 - Implemented getting route information between two locations using Directions API
 - Implemented drawing a polyline between endpoints on Google Maps fragments
 - Changed fare calculation to use route distance
-- Implemented push notifications for receiving ride acceptance updates
+- Implemented Firebase cloud functions and client code for ride offer push notifications
 - Code cleanup and minor UI changes
 
 ## **Amy**
