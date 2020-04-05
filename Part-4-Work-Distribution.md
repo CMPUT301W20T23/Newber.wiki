@@ -10,12 +10,14 @@
 - Changed fare calculation to use route distance
 - Implemented Firebase cloud functions and client code for ride offer push notifications
 - Code cleanup and minor UI changes
+- Updated UI mockups and storyboard sequences
 
 ## **Amy**
 - Implemented rating of driver by the rider upon payment completion
 - Code cleanup and minor bug fixes
 - Fixed existing unit testing following updates to the model classes
 - Added new unit tests for new Route class created
+- Updated UI mockups and storyboard sequences
 
 ## **Gaurav**
 - Implemented user input of fare using soft keyboard
